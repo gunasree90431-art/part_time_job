@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tamil Nadu Job Finder</title>
+
+    <!-- Leaflet Map CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📍 Tamil Nadu Job Finder</h1>
+        <p>Find nearby part-time jobs easily</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search job or location..."
+            >
+
+            <button id="searchBtn">Search</button>
+            <button id="locationBtn">My Location</button>
+        </section>
+
+        <h2>Available Part-Time Jobs</h2>
+
+        <div id="jobList" class="job-list"></div>
+
+        <h2>Job Locations in Tamil Nadu</h2>
+
+        <div id="map"></div>
+
+        <p class="note">
+            Note: These are sample job listings for project demonstration,
+            not verified real vacancies.
+        </p>
+    </main>
+
+    <footer>
+        <p>© 2026 Tamil Nadu Job Finder</p>
+    </footer>
+
+    <!-- Leaflet Map JavaScript -->
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
